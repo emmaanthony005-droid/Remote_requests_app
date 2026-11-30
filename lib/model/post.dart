@@ -23,7 +23,7 @@ class Post{
 
    Map<String, dynamic> toJson(){
      return{
-       "userid" : userId,
+       "userId" : userId,
        "title" : title,
        "body" : body,
      };
