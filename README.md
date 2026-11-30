@@ -1,17 +1,9 @@
-# remote_requests
+# Remote_requests Using Flutter
 
-A new Flutter project.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+<img width="1348" height="719" alt="Remote 1" src="https://github.com/user-attachments/assets/5289d930-30d4-4f7c-9d0d-d97ca85e8acf" />
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1366" height="211" alt="Remote 2" src="https://github.com/user-attachments/assets/fba0c64d-378c-4403-b5ee-ecb5d7d26efc" />
